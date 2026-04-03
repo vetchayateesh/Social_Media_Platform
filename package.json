@@ -1,0 +1,14 @@
+{
+  "name": "social-media-platform",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix backend install; npm --prefix frontend install",
+    "dev": "npx concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend start\"",
+    "test": "npm --prefix backend test; npm --prefix frontend test -- --watchAll=false",
+    "build": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
